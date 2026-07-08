@@ -1,0 +1,20 @@
+# Number of samples to use
+MAX_SAMPLES = 5000
+
+# Vocabulary sizes
+CODE_VOCAB_SIZE = 20000
+SUMMARY_VOCAB_SIZE = 10000
+
+# Sequence lengths
+MAX_CODE_LENGTH = 200
+MAX_SUMMARY_LENGTH = 30
+
+# Training
+BATCH_SIZE = 32
+EPOCHS = 20
+
+# Embedding
+EMBEDDING_DIM = 256
+
+# GRU
+GRU_UNITS = 256
