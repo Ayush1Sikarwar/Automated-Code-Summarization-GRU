@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated files
+saved_model/
+outputs/
+
+# Dataset cache (optional)
+data/raw/
+
+# Operating system
+.DS_Store
+Thumbs.db
